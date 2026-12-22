@@ -1,3 +1,5 @@
+![Two versions of a record slide together and only the changed lines light up](.github/readme-assets/hero.svg)
+
 # SnapshotPy
 
 **SnapshotPy** is a typed Python library for comparing values, explaining structured changes, applying patches, reversing changes, serializing patch data, and creating deterministic snapshots for tests and debugging.
